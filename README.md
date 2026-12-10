@@ -13,6 +13,12 @@
 
 </div>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./snake.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./snake.svg" />
+  <img alt="Animated GitHub contribution snake" src="./snake.svg" width="100%" />
+</picture>
+
 ---
 
 ## About
@@ -105,12 +111,6 @@ I enjoy learning by building, solving challenging problems, and exchanging ideas
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=ealejor&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ealejor&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./snake.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./snake.svg" />
-  <img alt="GitHub contribution snake animation" src="./snake.svg" width="100%" />
-</picture>
 
 </div>
 
