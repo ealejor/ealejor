@@ -109,8 +109,11 @@ I enjoy learning by building, solving challenging problems, and exchanging ideas
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ealejor&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ealejor&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+<a href="https://github.com/ealejor">
+  <img src="https://ghchart.rshah.org/58a6ff/ealejor" alt="ealejor's GitHub contribution chart" width="100%" />
+</a>
+
+**[View GitHub activity →](https://github.com/ealejor?tab=overview&from=2026-01-01&to=2026-12-31)**
 
 </div>
 
