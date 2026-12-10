@@ -1,113 +1,58 @@
-::: {align="center"}
+<div align="center">
+
 # Edgar
 
 ### Software Developer · Founder & CEO at [TupackGO](https://github.com/TupackGO)
 
 **Engineering ideas into useful technology.**
 
-[![Profile
-views](https://komarev.com/ghpvc/?username=ealejor&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS)](https://github.com/ealejor)
-[![GitHub](https://img.shields.io/badge/GitHub-ealejor-181717?style=for-the-badge&logo=github)](https://github.com/ealejor)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ealejor)
-[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x)](https://twitter.com/e_alejo_r)
-:::
+[![Profile views](https://komarev.com/ghpvc/?username=ealejor&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS)](https://github.com/ealejor)
+[![GitHub](https://img.shields.io/badge/GitHub-ealejor-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ealejor)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ealejor)
+[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/e_alejo_r)
 
-------------------------------------------------------------------------
+</div>
+
+---
 
 ## About
 
-I'm a software developer interested in understanding how things work,
-designing reliable software, and turning ideas into practical solutions.
+I'm a software developer focused on understanding how systems work, designing reliable software, and turning ideas into practical solutions.
 
--   **Founder & CEO** at **[TupackGO](https://github.com/TupackGO)** ---
-    software development and IoT.
--   **Education:** Computer Science student at Universidad Mayor de San
-    Andrés.
--   **Software:** architecture, domain modeling, clean design, and
-    developer tools.
--   **Embedded:** ESP32, ESP-IDF, C/C++, and connected devices.
--   **Mobile:** Android development with Kotlin.
--   **Exploring:** Rust, artificial intelligence, and real-time systems.
+- **Founder & CEO** at [TupackGO](https://github.com/TupackGO) — software development and IoT.
+- **Education:** Computer Science student at Universidad Mayor de San Andrés.
+- **Software:** architecture, domain modeling, clean design, and developer tools.
+- **Embedded:** ESP32, ESP-IDF, C/C++, and connected devices.
+- **Mobile:** Android development with Kotlin.
+- **Exploring:** Rust, artificial intelligence, and real-time systems.
 
-I enjoy learning by building, solving challenging problems, and
-exchanging ideas with other developers.
+I enjoy learning by building, solving challenging problems, and exchanging ideas with other developers.
 
 ## Focus Areas
 
-```{=html}
 <table>
-```
-```{=html}
-<tr>
-```
-```{=html}
-<td width="50%">
-```
-```{=html}
-<h3>
-```
-Software Engineering
-```{=html}
-</h3>
-```
-Clean Architecture · DDD · Domain Modeling · Modular Systems
-```{=html}
-</td>
-```
-```{=html}
-<td width="50%">
-```
-```{=html}
-<h3>
-```
-Embedded & IoT
-```{=html}
-</h3>
-```
-ESP32 · ESP-IDF · Firmware · Device Communication
-```{=html}
-</td>
-```
-```{=html}
-</tr>
-```
-```{=html}
-<tr>
-```
-```{=html}
-<td width="50%">
-```
-```{=html}
-<h3>
-```
-Android Development
-```{=html}
-</h3>
-```
-Kotlin · Android · Gradle · Application Architecture
-```{=html}
-</td>
-```
-```{=html}
-<td width="50%">
-```
-```{=html}
-<h3>
-```
-Systems & Tooling
-```{=html}
-</h3>
-```
-Rust · C/C++ · Real-Time Systems · Developer Tools
-```{=html}
-</td>
-```
-```{=html}
-</tr>
-```
-```{=html}
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Software Engineering</h3>
+      Clean Architecture · DDD · Domain Modeling · Modular Systems
+    </td>
+    <td width="50%" valign="top">
+      <h3>Embedded &amp; IoT</h3>
+      ESP32 · ESP-IDF · Firmware · Device Communication
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Android Development</h3>
+      Kotlin · Android · Gradle · Application Architecture
+    </td>
+    <td width="50%" valign="top">
+      <h3>Systems &amp; Tooling</h3>
+      Rust · C/C++ · Real-Time Systems · Developer Tools
+    </td>
+  </tr>
 </table>
-```
+
 ## Tech Stack
 
 **Languages**
@@ -142,39 +87,46 @@ Rust · C/C++ · Real-Time Systems · Developer Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
-![IntelliJ
-IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
 ![CLion](https://img.shields.io/badge/CLion-000000?style=flat-square&logo=clion&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
 ## What I'm Building
 
--   **IoT & Embedded Frameworks** --- reusable components and
-    abstractions for ESP32-based devices.
--   **Android Applications** --- Kotlin applications shaped around
-    thoughtful domain models and maintainable architecture.
--   **Developer Tools** --- plugins and tools that make engineering
-    workflows better.
+- **IoT & Embedded Frameworks** — reusable components and abstractions for ESP32-based devices.
+- **Android Applications** — Kotlin applications shaped around thoughtful domain models and maintainable architecture.
+- **Developer Tools** — plugins and tools that improve engineering workflows.
 
-> Add links to your public repositories here as projects become
-> available.
+> Public project links will appear here as repositories become available.
 
 ## GitHub Activity
 
-::: {align="center"}
-`<img height="165" src="https://github-readme-stats.vercel.app/api?username=ealejor&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics" />`{=html}
-`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ealejor&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />`{=html}
-:::
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ealejor&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ealejor&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./snake.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./snake.svg" />
+  <img alt="GitHub contribution snake animation" src="./snake.svg" width="100%" />
+</picture>
+
+</div>
 
 ## Let's Connect
 
-::: {align="center"}
+<div align="center">
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ealejor)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/e_alejo_r)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ealejor.dev@gmail.com)
 [![TupackGO](https://img.shields.io/badge/TupackGO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TupackGO)
-:::
 
-::: {align="center"}
+</div>
+
+<div align="center">
+
 *Build with purpose. Keep exploring. Innovate.*
-:::
+
+</div>
